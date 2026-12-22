@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hitisha Jeswani — Portfolio</title>
+<meta name="claude:search" content="Personal portfolio website of Hitisha Jeswani, a computer science student who builds, designs and writes. Opens with a cinematic 3D laptop reveal, then an interactive 3D miniature studio with four switchable worlds, a laptop that switches between projects, a paper-cream research lab with case studies and notebook sketches, a clickable keyboard of technical skills, a 3D memory wall of personal beliefs, posters, poems, leadership and a playful contact section. Dark studio look that opens into ivory paper, with hot pink throughout.">
+<meta name="description" content="Hitisha Jeswani: a CSE student who builds, designs and writes, and feels all of it.">
+<meta property="og:title" content="Hitisha Jeswani">
+<meta property="og:description" content="I love making things that feel something. Tech, research, design and writing.">
+<meta property="og:image" content="assets/posters/saanjh.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23D81B5A'/%3E%3Ctext x='32' y='46' font-size='40' text-anchor='middle' fill='%23F6EDE0' font-family='Georgia' font-style='italic'%3Eh%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..900&family=Caveat:wght@600;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@500&family=Rozha+One&display=swap">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="lab.css">
+<link rel="stylesheet" href="wall.css">
+<script>
+/* the opening plays once per visit, never when arriving on a section link or with reduced motion */
+{ let seen = false; try { seen = sessionStorage.getItem('introSeen'); } catch { /* private mode */ }
+  if (!seen && location.hash.length < 2 && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    const r = document.documentElement, o = document.createElement('div'); r.classList.add('op'); o.id = 'opening';
+    o.innerHTML = '<p>hitisha<i>.</i></p><button id="skip">Skip intro</button>'; r.append(o);
+    const out = () => { r.classList.remove('op'); o.remove(); }; o.lastChild.onclick = out; setTimeout(() => { if (!r.classList.contains('op-on')) out(); }, 12000);
+  } }
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav">
+  <a class="logo" href="#top">hitisha<i>.</i></a>
+  <nav aria-label="Main">
+    <a href="#work">Work</a><a href="#lab">Lab</a><a href="#skills">Skills</a><a href="#design">Design</a><a href="#writing">Writing</a><a href="#experience">Experience</a><a href="#contact" class="hi">Say hi</a>
+  </nav>
+</header>
+
+<main id="main">
+<section class="hero" id="top">
+  <p class="giant" aria-hidden="true">HITISHA</p>
+  <p class="scrawl" aria-hidden="true"><span id="scrawl">designer</span></p>
+  <div class="intro">
+    <h1>I love making things that feel something.</h1>
+    <p>I'm Hitisha Jeswani, a CSE student who builds, designs and writes, and feels all of it.</p>
+    <p class="btns"><a class="btn" href="#work">See what I've built</a><a class="btn ghost" href="#contact">Let's talk</a></p>
+  </div>
+  <div class="stage">
+    <svg class="desk" viewBox="0 0 760 440" role="img" aria-label="A desk at night: a lamp, a stack of books, an open laptop, a glass of fruit juice, a plate of pani puri, an ice cream sundae and some fruit">
+      <defs>
+        <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFD48C" stop-opacity=".62"/><stop offset="1" stop-color="#FFD48C" stop-opacity=".04"/></linearGradient>
+        <linearGradient id="scr" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2D2848"/><stop offset="1" stop-color="#17142A"/></linearGradient>
+        <linearGradient id="clay" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#D9774A"/><stop offset="1" stop-color="#8E3F26"/></linearGradient>
+        <linearGradient id="alu" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#D9D5E2"/><stop offset="1" stop-color="#8F8AA3"/></linearGradient>
+      </defs>
+      <path d="M118 148 L176 112 L330 404 L20 404 Z" fill="url(#beam)"/>
+      <!-- wall notes -->
+      <g transform="translate(588 196) rotate(5)"><rect width="104" height="84" fill="#FFE08A"/><path d="M104 84 h-20 l20 -20z" fill="#D9B95F"/><text x="12" y="36" class="sv-hand">kal ho</text><text x="12" y="62" class="sv-hand">na ho</text></g>
+      <!-- lamp -->
+      <ellipse cx="62" cy="404" rx="44" ry="8" fill="#0E0C18"/><path d="M22 402 q40 -22 80 0z" fill="#E8336F"/>
+      <path d="M62 392 L34 262 L132 142" fill="none" stroke="#C7C2D4" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="34" cy="262" r="9" fill="#E8336F"/>
+      <path d="M112 152 Q108 104 150 92 L184 116 Z" fill="#E8336F"/><path d="M150 92 L184 116 L160 126 Z" fill="#A3164A"/><ellipse cx="149" cy="133" rx="41" ry="9" transform="rotate(-27 149 133)" fill="#FFE9BF"/>
+      <!-- books -->
+      <g><rect x="122" y="378" width="122" height="26" rx="3" fill="#3B48D9"/><rect x="122" y="378" width="14" height="26" fill="#2831A3"/><text x="146" y="396" class="sv-book">Federated learning</text>
+      <rect x="130" y="354" width="108" height="24" rx="3" fill="#F6EDE0"/><rect x="130" y="354" width="12" height="24" fill="#D8C9B3"/><text x="152" y="371" class="sv-book dk">Poems, mostly</text>
+      <rect x="126" y="334" width="112" height="20" rx="3" fill="#E8336F"/><rect x="126" y="334" width="12" height="20" fill="#A3164A"/><text x="148" y="349" class="sv-book">DBMS, BCNF</text></g>
+      <!-- laptop -->
+      <rect x="266" y="162" width="300" height="208" rx="14" fill="url(#alu)"/><rect x="271" y="167" width="290" height="198" rx="10" fill="#0D0B16"/><rect x="280" y="178" width="272" height="178" rx="3" fill="url(#scr)"/>
+      <g class="sv-code"><circle cx="292" cy="190" r="3.5" fill="#FF5F6D"/><circle cx="303" cy="190" r="3.5" fill="#FFC877"/><circle cx="314" cy="190" r="3.5" fill="#8FD9B6"/>
+      <text x="292" y="219"><tspan fill="#FF7BA5">const</tspan> hitisha = {</text><text x="308" y="240">builds: <tspan fill="#8FD9B6">"apps + ML"</tspan>,</text><text x="308" y="261">writes: <tspan fill="#8FD9B6">"poems"</tspan>,</text><text x="308" y="282">needs: <tspan fill="#FFC877">"snacks first"</tspan>,</text><text x="292" y="303">}</text><text x="292" y="331">hitisha.<tspan fill="#FF7BA5">ship</tspan>()<tspan class="caret" fill="#F6EDE0">▌</tspan></text></g>
+      <path d="M262 370 H570 L596 398 H236 Z" fill="#C9C4D6"/><path d="M282 374 H550 L562 388 H270 Z" fill="#38334E"/><path d="M236 398 H596 v5 q0 3 -6 3 H242 q-6 0 -6 -3z" fill="#77718D"/>
+      <!-- juice -->
+      <path d="M622 398 L634 300 L648 294" fill="none" stroke="#E8336F" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M602 326 H640 L635 404 H607 Z" fill="#fff" opacity=".28"/><path d="M603.500 342 H638.500 L635 401 H607 Z" fill="#FF9F2E"/><path d="M628 342 H638.500 L635 401 H627 Z" fill="#E57E12"/><ellipse cx="621" cy="342" rx="17.500" ry="3.500" fill="#FFC36B"/>
+      <circle cx="604" cy="326" r="12" fill="#FF9F2E"/><circle cx="604" cy="326" r="9.500" fill="#FFE0A3"/><path d="M604 317v18M595 326h18M598 320l12 12M610 320l-12 12" stroke="#FF9F2E" stroke-width="1.500"/>
+      <!-- pani puri -->
+      <path d="M654 352 H694 Q692 376 680 380 H668 Q656 376 654 352Z" fill="#C7C2D4"/><path d="M684 352 H694 Q692 376 680 380 H674 Q685 372 684 352Z" fill="#8F8AA3"/><ellipse cx="674" cy="352" rx="20" ry="4.500" fill="#E9E6F0"/><ellipse cx="674" cy="352.500" rx="16.500" ry="3" fill="#6FA83C"/>
+      <ellipse cx="672" cy="401" rx="37" ry="6" fill="#3B48D9"/><ellipse cx="672" cy="398.500" rx="31" ry="3.800" fill="#6C78F0"/>
+      <circle cx="652" cy="386" r="13" fill="#E9AE4E"/><path d="M658.5 374.82a13 13 0 0 1 -9.75 23.400000000000002a16.25 16.25 0 0 0 9.75 -23.400000000000002z" fill="#C07F28"/><ellipse cx="652" cy="377.94" rx="8.06" ry="4.42" fill="#7A4A18"/><ellipse cx="652" cy="378.72" rx="6.5" ry="3.25" fill="#7DB548"/><circle cx="653.5" cy="377.42" r="1.6" fill="#F6EDE0"/><circle cx="693" cy="386" r="13" fill="#E9AE4E"/><path d="M699.5 374.82a13 13 0 0 1 -9.75 23.400000000000002a16.25 16.25 0 0 0 9.75 -23.400000000000002z" fill="#C07F28"/><ellipse cx="693" cy="377.94" rx="8.06" ry="4.42" fill="#7A4A18"/><ellipse cx="693" cy="378.72" rx="6.5" ry="3.25" fill="#7DB548"/><circle cx="694.5" cy="377.42" r="1.6" fill="#F6EDE0"/><circle cx="672.5" cy="384" r="14" fill="#E9AE4E"/><path d="M679.5 371.96a14 14 0 0 1 -10.5 25.2a17.5 17.5 0 0 0 10.5 -25.2z" fill="#C07F28"/><ellipse cx="672.5" cy="375.32" rx="8.68" ry="4.760000000000001" fill="#7A4A18"/><ellipse cx="672.5" cy="376.16" rx="7.0" ry="3.5" fill="#7DB548"/><circle cx="674.0" cy="374.76" r="1.6" fill="#F6EDE0"/>
+      <g transform="translate(6 0)">
+      <!-- ice cream -->
+      <circle cx="733" cy="350" r="14" fill="#F7A8C2"/><circle cx="757" cy="350" r="14" fill="#7A4630"/><circle cx="745" cy="334" r="15" fill="#FFF3DC"/><path d="M731 332 Q734 316 747 318 Q760 321 760 335 Q756 341 752 335 Q748 343 743 336 Q737 342 731 332Z" fill="#5A2E1E"/>
+      <circle cx="746" cy="313" r="6.500" fill="#D81B5A"/><path d="M747 307q2 -9 9 -11" fill="none" stroke="#5FA64A" stroke-width="2.500" stroke-linecap="round"/><path d="M758 330 L774 302" stroke="#D9A25B" stroke-width="6" stroke-linecap="round"/>
+      <path d="M717 354 H773 Q770 382 749 386 V396 H741 V386 Q720 382 717 354Z" fill="#BFDDF3"/><path d="M756 354 H773 Q770 382 749 386 Q757 374 756 354Z" fill="#8DB9DA"/><ellipse cx="745" cy="400" rx="19" ry="5" fill="#BFDDF3"/>
+      <!-- fruits -->
+      <path d="M774 372 Q790 398 826 378 Q829 372 824 370 Q802 380 784 364Z" fill="#FFD23F"/><path d="M774 372 Q790 398 826 378 Q800 386 780 368Z" fill="#E0A81E"/>
+      <circle cx="786" cy="390" r="15" fill="#FF8A1F"/><path d="M797 380a15 15 0 0 1 -14 25a19 19 0 0 0 14 -25z" fill="#D9650C"/><path d="M784 376q4 -7 11 -5q-3 6 -11 5z" fill="#5FA64A"/>
+      <path d="M815 379 C803 371 796 384 801 395 C804 404 810 406 815 403 C820 406 827 404 830 395 C834 384 827 371 815 379Z" fill="#D8263C"/><path d="M824 376 C833 380 833 392 828 399 C825 405 819 405 815 403 C824 398 827 386 824 376Z" fill="#9C1230"/><path d="M815 379q0 -7 5 -11" fill="none" stroke="#5A2E1E" stroke-width="2.500" stroke-linecap="round"/>
+      </g>
+    </svg>
+    <div class="lanyard" id="lanyard">
+      <span class="strap"></span><span class="hook"></span>
+      <div class="flip" id="flip" role="button" tabindex="0" aria-pressed="false" aria-label="Developer card. Press to flip it over.">
+      <div class="idcard">
+        <b>Developer card</b>
+        <div class="mono"><i>h</i></div>
+        <strong>Hitisha Jeswani</strong>
+        <span>B.Tech CSE, 2025 – 29</span><span>Manipal University Jaipur</span>
+        <em>runs on snacks</em>
+      </div>
+      <div class="idcard back">
+        <b>The other side</b>
+        <p><i>also a</i>poet, organiser, overthinker</p><p><i>researching</i>federated learning</p><p><i>brands who said yes</i>six</p>
+        <em>feels all of it</em>
+      </div></div>
+    </div>
+  </div>
+  <div class="edge" aria-hidden="true"></div>
+  <div class="worldbar"><div id="worlds" role="group" aria-label="Change the studio"><button data-w="design" aria-pressed="false">Design</button><button data-w="writing" aria-pressed="false">Writing</button><button data-w="tech" aria-pressed="false">Tech</button><button data-w="experience" aria-pressed="false">Experience</button></div><p id="worldcap" aria-live="polite">Pick a world and the studio changes.</p></div>
+  <p class="keys3"><button id="go3">Laptop: open my featured projects</button><button id="shelf3">Books: my interests and experience</button></p>
+  <span class="tip3" id="tip3" aria-hidden="true"></span>
+</section>
+
+<section class="about" id="about">
+  <div class="wrap two">
+    <div><h2>Tech mind. Full heart.</h2><p class="motto" id="motto"></p></div>
+    <div id="bio"></div>
+  </div>
+  <dl class="wrap facts">
+    <div><dt>projects and research</dt><dd id="nproj"></dd></div>
+    <div><dt>brand sponsors secured</dt><dd>6</dd></div>
+    <div><dt>clubs I've run events with</dt><dd>10+</dd></div>
+    <div><dt>SIH internal rounds cleared, both years</dt><dd>2/2</dd></div>
+  </dl>
+</section>
+
+<section class="show" id="work">
+  <div class="pin">
+    <div class="showhead wrap"><h2>Things I've <span class="out">built.</span></h2></div>
+    <div class="laptop"><div class="lid"><div class="screen" id="screen"></div></div><div class="base"></div></div>
+    <div class="cap wrap"><div id="cap" aria-live="polite"></div><div class="dots" id="dots" role="group" aria-label="Featured projects"></div></div>
+  </div>
+</section>
+<section class="lab" id="lab" aria-labelledby="lab-h">
+  <div class="labhero">
+    <div class="gridfade" aria-hidden="true"></div><div class="tone t1" aria-hidden="true" data-p="-.05"></div>
+    <div class="lw">
+      <p class="mono-l">Tech and research, field notes</p>
+      <h2 id="lab-h"><span>where curiosity meets</span> <em>computation.</em></h2>
+      <svg class="qsketch" data-p=".07" viewBox="0 0 330 190" role="img" aria-label="A hand-drawn question mark with an arrow turning it into a pair of code braces"><g class="pen"><path d="M34 62 C30 20 98 12 98 56 C98 88 62 84 64 118"/><path d="M63 141 l2 3" stroke-width="9"/><path class="pk" d="M118 88 C146 62 172 62 204 82 M190 66 L206 83 L184 90"/><path d="M254 30 C234 30 244 68 238 80 C236 88 228 90 224 91 C230 92 236 96 238 104 C243 120 232 150 254 152"/><path d="M282 30 C302 30 292 68 298 80 C300 88 308 90 312 91 C306 92 300 96 298 104 C293 120 304 150 282 152"/></g><text x="20" y="182">curiosity,</text><text x="116" y="122" class="pkt">translated</text><text x="222" y="182">into code.</text></svg>
+      <div class="floaty" data-p="-.04">CURRENTLY EXPLORING<br><b>VERSION 2026</b></div>
+      <div class="herolow">
+        <div class="term" aria-hidden="true"><span class="holes"></span><p><i>hitisha@lab</i> ~ % <span id="typed"></span><u></u></p></div>
+        <p class="dek">Experiments, algorithms, ambitious ideas and the occasional rabbit hole. A little thinking, a little building, a lot of figuring things out.</p>
+      </div>
+    </div>
+  </div>
+  <div class="tick" aria-hidden="true"><p id="tick"></p></div>
+
+  <article class="cs c1 lw">
+    <div class="cs-top"><span class="num" aria-hidden="true"><b>1</b></span><div><p class="mono-l">Case file: ForecastIQ / CertaintyIQ</p><h3 data-viz="v1">CertaintyIQ</h3><p class="desc">AI-driven demand forecasting that admits what it doesn't know</p></div></div>
+    <figure class="viz v1" id="v1"><svg id="fan" viewBox="0 0 1000 430" role="img" aria-label="Illustration of a demand forecast that opens into a widening range, with low, medium and high inventory-risk tiers"></svg><figcaption>Illustration of the idea, not project data. Move across it to read the range.</figcaption></figure>
+    <div class="cs-body" data-case="0"></div>
+  </article>
+
+  <article class="cs c2"><div class="lw">
+    <figure class="viz v2" id="v2"><div class="sheet2"><svg viewBox="0 0 420 480" role="img" aria-label="Concept sketch of a paper ledger with a pencil line linking its rows to a small network of nodes"><g class="rule" id="rules"></g><path d="M70 0V480M300 0V480" stroke="#D81B5A" stroke-width="1.500" opacity=".55"/><g class="bars" id="lbars"></g><path id="link" d="M318 92 C360 100 372 140 352 178 S322 244 356 284" fill="none" stroke="#D81B5A" stroke-width="2.500" stroke-linecap="round" stroke-dasharray="1 7"/><g class="nodes"><path d="M352 178 L388 210 L356 284 L322 330 L380 346 L356 284"/><circle cx="352" cy="178" r="9"/><circle cx="388" cy="210" r="7"/><circle cx="356" cy="284" r="12" class="hot"/><circle cx="322" cy="330" r="7"/><circle cx="380" cy="346" r="8"/></g><text x="84" y="50">money in</text><text x="84" y="266">money out</text><text x="306" y="462" style="font-size:20px;fill:#D81B5A">concept sketch</text></svg></div><span class="ann a1">rows of numbers</span><span class="ann a2">patterns worth noticing</span></figure>
+    <div class="side"><span class="num" aria-hidden="true"><b>2</b></span><p class="mono-l">Case file: BizFinance AI</p><h3 data-viz="v2">BizFinance <em>AI</em></h3><p class="desc">AI and ML for financial management</p><div class="cs-body" data-case="1"></div></div>
+  </div></article>
+
+  <article class="cs c3 lw">
+    <h3 data-viz="v3">Crave<em>Craft</em></h3>
+    <div class="c3grid">
+      <div class="l"><span class="num" aria-hidden="true"><b>3</b></span><p class="mono-l">Case file: CraveCraft</p><p class="desc">food, nutrition and lifestyle, cooked in Java</p><div class="cs-body" data-case="2" data-part="a"></div></div>
+      <figure class="viz v3" id="v3"><div class="tone t3" aria-hidden="true"></div><svg viewBox="0 0 520 520" role="img" aria-label="A steel thali seen from above. Each bowl stands for a part of the app: menu, cart with GST bill, calorie tracking, mood-based suggestions and a weekly meal planner" id="thali"></svg><p class="dish" id="dish" aria-live="polite">Hover or tap a bowl</p></figure>
+      <div class="r"><div class="cs-body" data-case="2" data-part="b"></div></div>
+    </div>
+  </article>
+
+  <div class="files"><div class="lw"><h3 class="fh">The whole filing cabinet</h3><p class="desc">peek at a title, open it for the story</p><ul id="projects"></ul></div><div class="peek" id="peek" aria-hidden="true"></div></div>
+
+  <div class="shout"><div class="tone t2" aria-hidden="true"></div><p>curiosity, <em>translated</em> into code.</p></div>
+
+  <div class="notes lw">
+    <h3>the things i'm currently <em>curious</em> about.</h3>
+    <div class="board" id="board"></div>
+  </div>
+
+  <div class="kit lw"><div><h3>What's on the bench</h3><p class="seen" id="seen">Hover or tap a label to see where I used it.</p></div><dl id="kit"></dl></div>
+</section>
+
+<section class="skills" id="skills">
+  <div class="wrap two">
+    <h2>Every key is a tool I <span class="out">build</span> with.</h2>
+    <div class="readout" id="readout" aria-live="polite"></div>
+  </div>
+  <div class="wrap kbwrap"><div class="kb" id="kb" role="group" aria-label="Technical skills keyboard"></div></div>
+</section>
+
+<section class="wall" id="live" aria-labelledby="wall-h">
+  <div class="sun" aria-hidden="true"></div><div class="dust" id="dust" aria-hidden="true"></div>
+  <div class="wallbox">
+    <header><p class="ex">Exhibits 01 to 04</p><h2 id="wall-h">things i <em>live by.</em></h2><p class="hw">little pieces of me. <span>go on, pick one up.</span></p></header>
+    <div class="stage3" id="stage3">
+      <figure class="pol p1" data-d="-.03"><i class="tp tp-b"></i><span style="background-image:url(assets/posters/saanjh.jpg);background-position:50% 62%"></span><figcaption>collected over time.</figcaption></figure>
+      <figure class="pol p2" data-d=".03"><i class="tp"></i><span style="background-image:url(assets/posters/hap.jpg);background-size:210%;background-position:6% 57%"></span><figcaption>comfort, basically</figcaption></figure>
+
+      <div class="obj o1" data-i="0" data-d=".02"><div class="shd"></div><div class="tilt">
+        <p class="slip"></p><div class="pp under"></div><div class="pp"></div><i class="curl"></i>
+        <div class="ink pc">
+          <svg class="sunny" viewBox="0 0 90 90"><g fill="none" stroke="#D9651E" stroke-width="3.500" stroke-linecap="round"><path d="M45 28c12-1 19 8 18 18s-9 17-19 16-17-9-16-18 7-15 18-15M45 15V5M45 85V75M15 45H5M85 45H75M24 24l-7-7M73 73l-7-7M66 24l7-7M17 73l7-7M38 42v2M52 42v2M37 51c5 6 11 6 16 0"/></g></svg>
+          <p class="ex">Exhibit 01</p><p class="say"></p>
+          <div class="addr3"><div class="stp"><svg viewBox="0 0 60 72"><rect width="60" height="72" fill="#F9C46B"/><circle cx="30" cy="38" r="15" fill="#E8552D"/><path d="M0 50q15-9 30 0t30 0v22H0z" fill="#7A2E5A"/><path d="M0 58q15-7 30 0t30 0v14H0z" fill="#4B1D4F"/><text x="6" y="14">आज</text></svg></div>
+          <svg class="pmk" viewBox="0 0 150 80"><g fill="none" stroke="#4B1D4F" stroke-width="2"><circle cx="38" cy="40" r="32"/><circle cx="38" cy="40" r="23"/><path d="M72 24q10-8 20 0t20 0 20 0 14 0M75 36q10-8 20 0t20 0 20 0 14 0M75 48q10-8 20 0t20 0 20 0 14 0M72 60q10-8 20 0t20 0 20 0 14 0"/></g><text x="38" y="38">TODAY</text><text x="38" y="50">ONLY</text></svg>
+          <p>to: whoever is waiting<br>for the right time</p><p>from: right now</p></div>
+        </div><i class="pin3"></i></div></div>
+
+      <div class="obj o2" data-i="1" data-d="-.02"><div class="shd"></div><div class="tilt">
+        <p class="slip"></p><div class="pp under"></div><div class="pp"></div><i class="curl"></i>
+        <div class="ink lt"><p class="ex">Exhibit 02</p><p class="dear">dear heart,</p><p class="say"></p><p class="ps">(yes, about that too.)</p><p class="sg">— h</p>
+          <svg class="mheart" viewBox="0 0 40 40"><path d="M20 34C4 24 2 12 9 8c6-3 10 2 11 6 1-5 6-9 12-6 7 4 3 16-12 26zM12 13c-2 3-1 7 3 11" fill="none" stroke="#D81B5A" stroke-width="2.600" stroke-linecap="round"/></svg>
+          <svg class="blot" viewBox="0 0 90 60"><g fill="#3A1748"><path d="M22 14c12-6 24 2 21 13s-18 14-25 6-6-14 4-19z"/><circle cx="56" cy="12" r="4"/><circle cx="66" cy="26" r="2.200"/><circle cx="50" cy="42" r="3"/><circle cx="8" cy="44" r="2"/></g></svg></div>
+        <svg class="flower" viewBox="0 0 120 220"><path d="M62 74C58 120 66 160 56 214" fill="none" stroke="#6E7F4C" stroke-width="3.500" stroke-linecap="round"/><path d="M61 128c-24-3-36-18-38-32 20 0 36 12 38 32zM60 160c20-6 32-20 32-36-18 4-32 16-32 36z" fill="#8C9B62"/><path d="M61 128C48 116 36 106 23 96M60 160c9-14 20-26 32-36" stroke="#6E7F4C" stroke-width="1.200" fill="none"/><g fill="#B9527A" stroke="#8E3459" stroke-width=".8"><path d="M62 52C48 38 46 14 62 8C78 14 76 38 62 52z" transform="rotate(0 62 52)" opacity=".93"/><path d="M62 52C48 38 46 14 62 8C78 14 76 38 62 52z" transform="rotate(45 62 52)" opacity=".93"/><path d="M62 52C48 38 46 14 62 8C78 14 76 38 62 52z" transform="rotate(90 62 52)" opacity=".93"/><path d="M62 52C48 38 46 14 62 8C78 14 76 38 62 52z" transform="rotate(135 62 52)" opacity=".93"/><path d="M62 52C48 38 46 14 62 8C78 14 76 38 62 52z" transform="rotate(180 62 52)" opacity=".93"/><path d="M62 52C48 38 46 14 62 8C78 14 76 38 62 52z" transform="rotate(225 62 52)" opacity=".93"/><path d="M62 52C48 38 46 14 62 8C78 14 76 38 62 52z" transform="rotate(270 62 52)" opacity=".93"/><path d="M62 52C48 38 46 14 62 8C78 14 76 38 62 52z" transform="rotate(315 62 52)" opacity=".93"/></g><circle cx="62" cy="52" r="10" fill="#C98B2E"/><circle cx="59" cy="50" r="5" fill="#E4B04E"/></svg><i class="tp fl"></i>
+        <svg class="clip3" viewBox="0 0 28 70"><path d="M8 22V54a6 6 0 0 0 12 0V13a9 9 0 0 0-18 0V50" fill="none" stroke="#857d92" stroke-width="3" stroke-linecap="round"/><path d="M8 22V54" stroke="#cfc8d9" stroke-width="1.200"/></svg></div></div>
+
+      <div class="obj o3" data-i="2" data-d=".045"><div class="shd"></div><div class="tilt">
+        <p class="slip"></p><div class="pp under"></div><div class="pp"></div><i class="curl"></i><i class="fold"></i>
+        <div class="ink nt3"><p class="ex">Exhibit 03</p>
+          <svg class="brain" viewBox="0 0 230 130"><g stroke="#2A1230" stroke-width="3.500" stroke-linecap="round" stroke-linejoin="round"><path fill="#F6A6C0" d="M58 98C38 100 26 84 36 70 24 58 34 38 52 40 54 22 78 16 90 28 104 16 126 24 126 42 144 44 150 64 138 74 146 90 130 102 114 97 104 108 70 110 58 98z"/><path fill="none" d="M90 28c-5 8-3 14 2 18M52 40c8 1 11 6 10 12M126 42c-8 1-12 6-11 12M36 70c8-3 13 0 15 5M138 74c-7-3-12-1-15 4"/><path fill="none" d="M66 66q7-6 13 0M98 66q7-6 13 0"/><path fill="#A3164A" d="M74 80q14 6 28 0q-2 16-14 16t-14-16z"/><path fill="#FF7BA5" d="M88 88q8 0 8 9 0 11-7 11t-6-12z"/><path fill="none" d="M34 88q-14 4-16 18M12 96v8q0 5 6 5t6-5v-8M18 109v15M146 86q10 0 14 10"/><path fill="#fffdf8" d="M160 92q8-3 9 10l-2 6h-6z"/><path fill="none" d="M164 108v16"/></g><g><circle cx="196" cy="48" r="17" fill="#E9AE4E"/><path d="M204 33a17 17 0 0 1-12 31 21 21 0 0 0 12-31z" fill="#C07F28"/><ellipse cx="195" cy="38" rx="10" ry="5.500" fill="#7A4A18"/><ellipse cx="195" cy="39" rx="8" ry="4" fill="#7DB548"/><circle cx="158" cy="42" r="3" fill="#2A1230"/><circle cx="168" cy="32" r="4.500" fill="#2A1230"/></g><g fill="#D81B5A"><path d="M18 24l3 8 8 1-6 6 2 8-7-4-7 4 2-8-6-6 8-1zM216 84l2 6 6 1-4 4 1 6-5-3-5 3 1-6-4-4 6-1zM166 6l2 5 5 1-4 4 1 5-4-3-5 3 1-5-4-4 6-1z"/></g></svg>
+          <p class="say"></p><p class="bat"><i></i> 2%, feed immediately</p></div>
+        <i class="tp"></i></div></div>
+
+      <div class="obj o4" data-i="3" data-d="0"><div class="shd"></div><div class="tilt">
+        <p class="slip"></p><div class="pp under"></div><div class="pp"></div><i class="curl"></i>
+        <div class="ink mn"><div class="awn"></div><p class="ex">Exhibit 04</p><p class="say"></p>
+          <ul><li><svg viewBox="0 0 40 40"><circle cx="20" cy="22" r="14" fill="#E9AE4E"/><path d="M27 10a14 14 0 0 1-10 25 18 18 0 0 0 10-25z" fill="#C07F28"/><ellipse cx="19" cy="13.500" rx="8.500" ry="4.500" fill="#7A4A18"/><ellipse cx="19" cy="14.500" rx="7" ry="3.300" fill="#7DB548"/></svg><b>pani puri</b><u></u><span>yes</span></li>
+          <li><svg viewBox="0 0 40 40"><path d="M11 19h18l-9 20z" fill="#D9A25B"/><path d="M20 19h9l-9 20z" fill="#B57C36"/><circle cx="20" cy="14" r="10" fill="#F7A8C2"/><path d="M10 15q2 8 6 2 3 7 7 0 4 5 7-2" fill="#F7A8C2"/><circle cx="21" cy="4" r="3.200" fill="#D81B5A"/></svg><b>ice cream</b><u></u><span>also yes</span></li>
+          <li><svg viewBox="0 0 40 40"><path d="M24 34L27 4l7-3" fill="none" stroke="#E8336F" stroke-width="2.600"/><path d="M9 13h22l-3 25H12z" fill="#FF9F2E"/><path d="M24 13h7l-3 25h-6z" fill="#E57E12"/><circle cx="9" cy="13" r="6.500" fill="#FFD48C" stroke="#FF9F2E" stroke-width="2"/></svg><b>fruit juice</b><u></u><span>obviously</span></li>
+          <li><svg viewBox="0 0 40 40"><path d="M20 12C9 5 2 17 7 28c3 8 9 10 13 7 4 3 10 1 13-7C38 17 31 5 20 12z" fill="#D8263C"/><path d="M28 10c9 4 7 24-3 26-3 0-5-1-5-1 8-4 11-16 8-25z" fill="#9C1230"/><path d="M20 12q0-6 4-9" stroke="#5A2E1E" stroke-width="2.500" fill="none"/></svg><b>something healthy</b><u></u><span>fine, okay</span></li></ul>
+          <p class="hwn">chef's note: seconds are not a question</p></div>
+        <div class="stk"><b>table for</b>me</div><i class="pin3 a"></i><i class="pin3 b"></i></div></div>
+
+      <p class="scrap s1" data-d=".05">not up for negotiation.</p><p class="scrap s2" data-d="-.04">some things just feel right.</p>
+    </div>
+  </div>
+</section>
+
+<section class="design" id="design">
+  <div class="wrap headrow"><div><h2>Visual <span class="out">stories.</span></h2><p>Five posters, five moods, from vintage Old Delhi to Swiss minimalism. Open one for the meaning behind it.</p></div>
+  <p class="arrows"><button id="pprev" aria-label="Previous poster">←</button><button id="pnext" aria-label="Next poster">→</button></p></div>
+  <div class="reel" id="reel" tabindex="0" role="group" aria-label="Posters"></div>
+</section>
+
+<section class="writing" id="writing"><div class="wrap"><h2>Words, mostly felt.</h2><ul id="pieces"></ul></div></section>
+
+<section class="exp" id="experience">
+  <div class="wrap">
+    <h2>Rooms I <span class="out">run</span> to.</h2>
+    <ul class="roles" id="roles"></ul>
+  </div>
+  <div class="yes"><div class="wrap"><h3>Six brands said yes</h3><ul id="sponsors"></ul></div></div>
+  <div class="wrap two gap">
+    <div><h3>Hackathons</h3><ul class="rows" id="hacks"></ul></div>
+    <div><h3>Also, outside the code</h3><ul class="rows" id="wins"></ul></div>
+  </div>
+  <div class="wrap"><h3>How I got here</h3>
+    <div class="path"><svg viewBox="0 0 1200 110" preserveAspectRatio="none" aria-hidden="true"><path d="M0 92 C 150 92 220 70 400 64 S 640 74 800 40 S 1080 4 1200 8"/></svg><ol id="journey"></ol></div>
+  </div>
+  <div class="wrap"><h3>People skills</h3><dl class="people" id="people"></dl></div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <h2>Got an idea?<br><span class="out">Let's talk.</span></h2>
+    <p class="hint">Tap what you need and I'll start the message for you.</p>
+    <div class="pit" id="pit" role="group" aria-label="What do you want to talk about?"></div>
+    <div class="brief"><p id="brief"></p><p class="btns"><a class="btn" id="mail" href="#contact">Email me this</a><button class="btn ghost" id="copy">Copy message</button></p></div>
+    <ul class="links" id="links"></ul>
+  </div>
+</section>
+</main>
+<footer><p class="wrap"><span class="sign">— hitisha</span><span>Made with logic, feeling and food. © <span id="yr"></span> <button id="replay">Replay the opening</button></span></p></footer>
+
+<dialog id="dlg" aria-labelledby="dlg-h"><button class="x" id="dlgx" aria-label="Close">×</button><div id="dlgb"></div></dialog>
+
+<script src="content.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/matter-js/0.19.0/matter.min.js"></script>
+<script src="app.js"></script>
+<script src="lab.js"></script>
+<script src="wall.js"></script>
+<script>
+/* Bring in the 3D studio once the page is readable, then play the opening once per visit.
+   Without WebGL, on data saver, or with reduced motion there is no opening and the page is just there. */
+addEventListener('load', async () => {
+  const root = document.documentElement, quit = () => { root.classList.remove('op'); document.getElementById('opening')?.remove(); window.heroPause = false; };
+  const c = document.createElement('canvas'), gl = c.getContext('webgl2'); if (!gl || navigator.connection?.saveData) return quit();
+  gl.getExtension('WEBGL_lose_context')?.loseContext();
+  const lib = 'https://cdnjs.cloudflare.com/ajax/libs/', get = (src) => new Promise((ok, no) => { const s = document.createElement('script'); s.src = src; s.onload = ok; s.onerror = no; document.body.append(s); });
+  const fonts = ['700 40px Caveat', '800 40px Archivo', '500 40px "JetBrains Mono"', '400 40px "Instrument Serif"'].map((f) => document.fonts.load(f)), wait = (ms) => new Promise((r) => setTimeout(r, ms));
+  window.heroPause = root.classList.contains('op'); let hero = null;
+  try { await Promise.all([get(lib + 'three.js/0.160.0/three.min.js'), get('hero3d.js'), Promise.race([Promise.allSettled(fonts), wait(2500)])]); hero = startHero(THREE); } catch (e) { console.warn('3D studio skipped', e); }
+  window.heroApi = hero; if (!window.THREE || !root.classList.contains('op')) return quit();
+  try { await Promise.all([get(lib + 'gsap/3.12.5/gsap.min.js'), get('intro.js')]); await playIntro(THREE, gsap, hero); } catch (e) { console.warn('Opening skipped', e); document.body.style.transform = ''; root.classList.remove('op-on'); quit(); hero && hero.wake(); }
+});
+</script>
+</body>
+</html>
